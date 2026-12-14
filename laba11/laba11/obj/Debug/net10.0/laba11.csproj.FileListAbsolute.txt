@@ -1,0 +1,15 @@
+C:\Users\Admin\source\repos\laba11\laba11\bin\Debug\net10.0\laba11.exe
+C:\Users\Admin\source\repos\laba11\laba11\bin\Debug\net10.0\laba11.deps.json
+C:\Users\Admin\source\repos\laba11\laba11\bin\Debug\net10.0\laba11.runtimeconfig.json
+C:\Users\Admin\source\repos\laba11\laba11\bin\Debug\net10.0\laba11.dll
+C:\Users\Admin\source\repos\laba11\laba11\bin\Debug\net10.0\laba11.pdb
+C:\Users\Admin\source\repos\laba11\laba11\obj\Debug\net10.0\laba11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\laba11\laba11\obj\Debug\net10.0\laba11.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\laba11\laba11\obj\Debug\net10.0\laba11.AssemblyInfo.cs
+C:\Users\Admin\source\repos\laba11\laba11\obj\Debug\net10.0\laba11.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\laba11\laba11\obj\Debug\net10.0\laba11.dll
+C:\Users\Admin\source\repos\laba11\laba11\obj\Debug\net10.0\refint\laba11.dll
+C:\Users\Admin\source\repos\laba11\laba11\obj\Debug\net10.0\laba11.pdb
+C:\Users\Admin\source\repos\laba11\laba11\obj\Debug\net10.0\laba11.genruntimeconfig.cache
+C:\Users\Admin\source\repos\laba11\laba11\obj\Debug\net10.0\ref\laba11.dll
+C:\Users\Admin\source\repos\laba11\laba11\obj\Debug\net10.0\laba11.csproj.Up2Date
